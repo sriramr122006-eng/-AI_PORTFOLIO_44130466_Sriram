@@ -1,0 +1,196 @@
+﻿review_id,app_version,stars,review_date,review_text,device
+REV001,3.4.1,3,2026-08-30,A voice search option would make finding items faster.,Android
+REV002,3.3.0,4,2026-09-25,Please let users switch between light and dark themes whenever they want.,Android
+REV003,3.4.1,3,2026-08-27,Please include date and category filters in the report export screen.,iOS
+REV004,3.3.0,3,2026-08-29,Can users export selected records instead of downloading everything?,Android
+REV005,3.2.0,3,2026-08-28,It would be useful to schedule dark mode for the evening hours.,iOS
+REV006,3.2.0,2,2026-10-26,The payment confirmation page is blank after a successful transaction.,iOS
+REV007,3.4.1,2,2026-07-19,Login gets stuck on the loading circle after I enter the verification code.,iOS
+REV008,3.3.0,2,2026-08-29,I still receive alerts after turning off notifications in settings.,iOS
+REV009,3.4.1,1,2026-10-28,Opening the settings page causes the application to restart.,iOS
+REV010,3.4.0,2,2026-08-23,My latest notes are missing from the web version even though they appear here.,iOS
+REV011,3.3.0,2,2026-06-24,The application becomes unresponsive when I open a large report.,Android
+REV012,3.4.1,2,2026-10-24,The app keeps showing yesterday's data after I refresh the page.,iOS
+REV013,3.4.1,2,2026-08-19,The saved card option disappears whenever I reach checkout.,iOS
+REV014,3.3.0,3,2026-10-28,I would like to export my filtered search results as a CSV file.,iOS
+REV015,3.4.1,1,2026-07-27,The application crashes on launch unless I restart my phone first.,iOS
+REV016,3.4.1,2,2026-08-30,The app uses too much battery when I leave it running in the background.,Android
+REV017,3.4.1,2,2026-08-04,The app becomes unusually hot on my phone after a few minutes.,iOS
+REV018,3.2.0,2,2026-10-27,Data synchronization stops whenever I switch from Wi-Fi to mobile data.,Android
+REV019,3.4.0,2,2026-08-08,Switching between tabs is laggy and sometimes misses my tap.,iOS
+REV020,3.4.1,3,2026-10-17,Please make sure every important action can be completed with a keyboard.,iOS
+REV021,3.4.1,3,2026-09-05,Please add Tamil and Telugu language options for regional users.,iOS
+REV022,3.4.0,3,2026-10-11,कृपया ऐप में हिंदी भाषा का विकल्प जोड़ें।,iOS
+REV023,3.4.0,2,2026-09-24,The app creates duplicate entries when the network reconnects.,iOS
+REV024,3.4.1,3,2026-11-17,The app should save drafts locally when the network is unavailable.,iOS
+REV025,3.4.1,4,2026-07-04,Excellent experience so far; the app has been reliable on my phone.,Android
+REV026,3.4.0,2,2026-09-29,I do not receive reminders even though notifications are enabled.,iOS
+REV027,3.4.0,3,2026-08-28,It would be helpful to share a read-only report link with colleagues.,iOS
+REV028,3.4.0,3,2026-11-13,Both larger text and high contrast options would improve readability.,Android
+REV029,3.4.0,4,2026-07-16,It would be useful to filter results by app version and device.,Android
+REV030,3.4.0,2,2026-11-19,Scheduled reminders are sent at the wrong time of day.,Android
+REV031,3.4.1,3,2026-08-19,The help page does not explain the difference between the two account types.,Android
+REV032,3.4.0,2,2026-09-07,I cannot sign in because the OTP arrives after it has expired.,Android
+REV033,3.4.1,2,2026-11-09,The notification badge remains visible after I read every message.,iOS
+REV034,3.4.1,3,2026-11-30,Local language support should cover notifications as well as the main screens.,iOS
+REV035,3.3.0,5,2026-09-11,"The design is neat, and the important information is easy to read.",iOS
+REV036,3.3.0,2,2026-11-12,My updated profile photo is not visible on my other device.,iOS
+REV037,3.4.0,1,2026-09-06,Tapping the back button on the detail page makes the app disappear.,iOS
+REV038,3.4.1,3,2026-08-15,Kindly add a dark appearance option in the next release.,iOS
+REV039,3.3.0,2,2026-07-28,UPI payment returns to the app without updating the confirmation screen.,iOS
+REV040,3.2.0,3,2026-11-02,Offline access and automatic syncing later would be a very useful combination.,iOS
+REV041,3.4.1,1,2026-11-25,It closes whenever I switch back to it from another application.,iOS
+REV042,3.4.0,1,2026-08-24,"After installing version 3.4.1, the application crashes several times a day.",iOS
+REV043,3.3.0,2,2026-08-24,The app keeps rejecting my correct password and sends me back to the login screen.,iOS
+REV044,3.4.1,3,2026-09-01,Please remember my last search when I return to the page.,Android
+REV045,3.3.0,2,2026-09-17,The notification opens an error page when I tap it.,iOS
+REV046,3.4.1,4,2026-10-19,The app should respect the phone's accessibility font-size setting.,Android
+REV047,3.4.0,2,2026-08-28,I cannot apply my valid discount code during checkout.,iOS
+REV048,3.3.0,2,2026-10-29,Changes made on my tablet do not appear on my phone.,iOS
+REV049,3.4.1,3,2026-08-04,தமிழ் மொழி ஆதரவு சேர்த்தால் இந்த செயலியை பயன்படுத்த மிகவும் எளிதாக இருக்கும்.,iOS
+REV050,3.4.1,5,2026-11-23,"Everything works as expected, and I appreciate the regular improvements.",Android
+REV051,3.4.1,2,2026-08-19,Items I delete return after I close and reopen the application.,Android
+REV052,3.4.0,3,2026-11-16,A simple mode with fewer buttons would help first-time users.,Android
+REV053,3.3.0,3,2026-08-12,Can you add an AMOLED black theme to reduce screen glare?,Android
+REV054,3.4.1,2,2026-07-14,Pages take a long time to load after the latest update.,Android
+REV055,3.4.1,2,2026-07-12,"My payment was deducted, but the app still shows the order as unpaid.",iOS
+REV056,3.4.1,2,2026-11-15,My saved items disappear when I sign in on a second device.,Android
+REV057,3.3.0,5,2026-07-30,The application is simple to understand and works smoothly for my daily tasks.,iOS
+REV058,3.4.1,2,2026-10-14,Tapping a notification opens the home page instead of the related item.,Android
+REV059,3.4.1,3,2026-10-18,I would like a weekly report that can be downloaded as Excel.,Android
+REV060,3.4.0,3,2026-07-29,Screen reader labels are needed for the buttons and navigation icons.,Android
+REV061,3.4.0,4,2026-10-20,A Bengali version would help many users in my area.,Android
+REV062,3.4.1,2,2026-08-16,The same item appears twice after I refresh the list.,Android
+REV063,3.2.0,4,2026-07-28,Please add a download option for important pages so they can be viewed offline.,Android
+REV064,3.4.1,2,2026-11-06,The app asks me to pay again when I reopen an already paid order.,iOS
+REV065,3.3.0,3,2026-11-24,I would like an option to download my activity history.,Android
+REV066,3.4.1,3,2026-06-26,A shareable PDF summary would be useful for meetings.,Android
+REV067,3.4.0,3,2026-10-21,Could you add a backup option to download all my account data?,Android
+REV068,3.4.1,2,2026-09-03,The sound alert does not play even when my phone volume is on.,iOS
+REV069,3.4.1,2,2026-12-01,The app displays a payment failed message even though the money was deducted.,iOS
+REV070,3.3.0,5,2026-08-03,The onboarding instructions were clear and helped me get started quickly.,iOS
+REV071,3.4.0,3,2026-07-19,The app would be more useful if it cached recently viewed content.,iOS
+REV072,3.4.0,2,2026-06-25,The app shows an alert for an item that I already deleted.,Android
+REV073,3.4.1,2,2026-06-23,"Card verification fails repeatedly, although the same card works on other apps.",iOS
+REV074,3.4.0,3,2026-08-12,Could you provide a setting to reduce animations and motion effects?,iOS
+REV075,3.4.1,2,2026-08-08,The transaction history shows the wrong date for my latest payment.,iOS
+REV076,3.2.0,3,2026-10-04,Dark mode is the main feature I am missing from this application.,iOS
+REV077,3.4.1,5,2026-09-14,Customer support helped me quickly when I had a small question.,Android
+REV078,3.2.0,3,2026-10-19,The app needs a comfortable night theme for people who use it before sleeping.,iOS
+REV079,3.3.0,3,2026-10-05,The white background is too bright; a dark interface would be helpful.,Android
+REV080,3.2.0,1,2026-10-04,The app freezes and closes when I open an image attachment.,iOS
+REV081,3.4.1,3,2026-08-29,Please support both CSV and PDF export formats.,iOS
+REV082,3.4.0,3,2026-07-20,I want the date and number formats to follow the selected language and region.,Android
+REV083,3.4.0,2,2026-08-20,The app takes nearly a minute to open even with a fast internet connection.,Android
+REV084,3.3.0,4,2026-11-24,Could you let users write notes offline and sync them later?,Android
+REV085,3.4.1,3,2026-10-02,Please add filters so I can narrow search results by date.,iOS
+REV086,3.2.0,2,2026-09-06,The app hangs for several seconds when I open the activity history.,Android
+REV087,3.3.0,2,2026-10-23,Notifications arrive hours after the event has already happened.,Android
+REV088,3.4.0,3,2026-10-11,I am not sure where to find the terms and conditions for this service.,Android
+REV089,3.4.0,3,2026-09-11,I would like to change the application language to Hindi.,Android
+REV090,3.4.0,4,2026-09-14,This app saves me time and has become part of my daily routine.,iOS
+REV091,3.3.0,3,2026-08-03,A clear all filters button would make the search screen easier to use.,Android
+REV092,3.4.0,3,2026-09-18,Please let users choose which columns appear in exported files.,iOS
+REV093,3.4.1,2,2026-07-15,I lost my saved preferences after reinstalling the app and signing in.,iOS
+REV094,3.4.0,2,2026-08-06,My wallet balance is not refreshed after adding money.,iOS
+REV095,3.4.0,2,2026-06-22,The password reset link opens a blank page instead of letting me change my password.,Android
+REV096,3.2.0,3,2026-09-08,Can someone explain how long account verification usually takes?,iOS
+REV097,3.3.0,2,2026-10-23,The keyboard appears late whenever I tap a search box.,iOS
+REV098,3.4.0,1,2026-11-02,The app stopped working after the newest update on my phone.,Android
+REV099,3.3.0,2,2026-09-06,The app consumes a lot of mobile data while doing nothing.,Android
+REV100,3.4.0,2,2026-11-08,Signing in with Google returns an error even though my Google account works elsewhere.,Android
+REV101,3.3.0,2,2026-08-05,My account data takes a long time to sync and sometimes never updates.,iOS
+REV102,3.4.1,2,2026-08-02,The notification settings switch turns itself off after restarting the app.,iOS
+REV103,3.4.1,2,2026-09-30,I have to clear app data before the login screen will accept my details.,Android
+REV104,3.4.1,3,2026-11-08,Please add a way to search within my saved items only.,iOS
+REV105,3.4.1,2,2026-08-24,I was charged twice for one purchase and the order history shows only one order.,Android
+REV106,3.3.0,3,2026-07-25,Please allow users to save frequently used search filters.,iOS
+REV107,3.4.1,4,2026-11-16,Please make the settings and dashboard available in a consistent dark theme.,Android
+REV108,3.4.0,3,2026-08-20,Please improve colour contrast between the text and background.,Android
+REV109,3.4.0,3,2026-08-24,Please add an option to export my records as a CSV file.,Android
+REV110,3.4.1,2,2026-07-19,The verification screen disappears before I can enter the full OTP.,iOS
+REV111,3.2.0,3,2026-07-12,A high contrast mode would make the interface easier to read.,Android
+REV112,3.3.0,3,2026-08-23,It would be great to have Kannada language support.,Android
+REV113,3.2.0,1,2026-10-02,The app crashes when I scroll through a long list of items.,Android
+REV114,3.4.1,1,2026-06-21,The app shuts down when I try to open the help section.,Android
+REV115,3.4.1,3,2026-08-11,Can you highlight the matching words inside each search result?,Android
+REV116,3.3.0,4,2026-07-04,A scheduled email report would save me time every week.,iOS
+REV117,3.4.0,2,2026-07-25,"There is no notification history, so I cannot find an alert I dismissed.",Android
+REV118,3.4.1,3,2026-09-24,I have a general question about the service before I start using it regularly.,Android
+REV119,3.3.0,3,2026-10-23,Can you add an offline indicator and show which data is available locally?,Android
+REV120,3.4.1,3,2026-10-23,Please make the most important screens available without an internet connection.,iOS
+REV121,3.4.0,3,2026-10-23,It would help if basic features worked during a temporary internet outage.,Android
+REV122,3.4.0,2,2026-11-08,I receive promotional alerts even though I disabled marketing messages.,Android
+REV123,3.4.1,2,2026-08-06,"Login panna OTP varudhu, aana app code incorrect nu solludhu.",iOS
+REV124,3.4.1,2,2026-10-22,The app sends the same notification five or six times.,Android
+REV125,3.4.0,3,2026-10-27,A PDF download would make it easier to share reports with my team.,iOS
+REV126,3.2.0,1,2026-07-03,The app closes by itself whenever I open the home screen.,iOS
+REV127,3.2.0,3,2026-11-16,I need to access previously opened reports without mobile data.,Android
+REV128,3.3.0,2,2026-07-09,Important reminders disappear from the notification centre too quickly.,iOS
+REV129,3.4.1,3,2026-10-13,Please add both voice search and a recent searches list.,Android
+REV130,3.3.0,5,2026-10-18,I like the clean layout and how quickly I can find what I need.,Android
+REV131,3.4.1,3,2026-11-23,An automatic day and night theme would improve the experience.,iOS
+REV132,3.3.0,1,2026-06-30,It crashes immediately after I tap the profile icon.,Android
+REV133,3.3.0,2,2026-08-14,"Search results take too long to appear, even for common words.",iOS
+REV134,3.4.1,3,2026-08-23,The app should support adjustable text size without breaking the layout.,Android
+REV135,3.4.0,3,2026-09-17,I would like a setting to download selected content for offline use.,Android
+REV136,3.4.0,2,2026-06-19,The latest version feels much slower than the previous version.,Android
+REV137,3.3.0,3,2026-11-02,Please add a backup download and a restore option for saved records.,iOS
+REV138,3.3.0,2,2026-11-16,The invoice total is different from the amount shown on the payment screen.,iOS
+REV139,3.2.0,2,2026-09-27,Animations stutter on simple screens that should load quickly.,iOS
+REV140,3.4.1,2,2026-11-06,The dashboard count does not match the records shown in my account.,Android
+REV141,3.4.0,3,2026-08-12,I want to read my history on a flight without connecting to Wi-Fi.,iOS
+REV142,3.4.0,3,2026-08-03,Please add dark mode and allow users to choose a custom accent colour.,iOS
+REV143,3.4.0,2,2026-08-10,"The app logs me out every time I close it, so I have to sign in again.",iOS
+REV144,3.2.0,3,2026-10-03,Could you add clearer labels instead of icons that are difficult to understand?,Android
+REV145,3.4.1,4,2026-07-14,A dark theme would make the app easier to use in a dim room.,Android
+REV146,3.4.0,2,2026-11-30,"The login button reacts, but nothing happens after I tap it.",iOS
+REV147,3.2.0,1,2026-10-02,The screen goes black for a moment and then the app closes.,Android
+REV148,3.4.0,3,2026-10-31,Can the help section be available in multiple Indian languages?,Android
+REV149,3.4.1,4,2026-10-09,Please support offline search across items that I have already saved.,Android
+REV150,3.3.0,2,2026-08-08,"Face unlock worked yesterday, but today the login screen freezes when I use it.",Android
+REV151,3.2.0,2,2026-06-28,Scrolling through the dashboard is very slow and jerky.,Android
+REV152,3.4.1,3,2026-10-04,I want search results to include suggestions while I type.,Android
+REV153,3.4.1,3,2026-09-22,Can you include Telugu translations for the menus and help pages?,Android
+REV154,3.4.1,1,2026-08-08,"Every time I open the notification tab, the whole app shuts down.",iOS
+REV155,3.4.1,4,2026-07-03,Could the search support spelling mistakes and similar words?,Android
+REV156,3.3.0,2,2026-10-15,My account is repeatedly logged out while I am actively using the app.,Android
+REV157,3.3.0,3,2026-07-22,I would like a night mode option in the appearance settings.,iOS
+REV158,3.4.0,3,2026-11-09,Please make touch targets larger so the buttons are easier to select.,iOS
+REV159,3.2.0,3,2026-11-21,Please add larger text settings for users who find the default font too small.,iOS
+REV160,3.4.1,3,2026-07-31,"Can you add sorting by newest, oldest, and most popular?",iOS
+REV161,3.4.1,3,2026-07-09,I would like captions for the tutorial videos in the help section.,iOS
+REV162,3.4.1,3,2026-08-27,Please add descriptive text for images used in important screens.,Android
+REV163,3.2.0,2,2026-10-25,The checkout button is disabled even when every required field is filled.,iOS
+REV164,3.4.0,3,2026-10-30,The app should let users select their preferred language during setup.,iOS
+REV165,3.4.1,2,2026-06-17,The refund status has not changed from pending for several days.,Android
+REV166,3.2.0,2,2026-08-30,The app freezes after biometric authentication and never opens my dashboard.,iOS
+REV167,3.4.1,1,2026-06-16,"A sudden crash deletes the text I was writing, which is very frustrating.",Android
+REV168,3.4.0,2,2026-11-28,Notifications stop arriving whenever battery saver is enabled.,Android
+REV169,3.3.0,3,2026-06-24,I want the app to remember my theme choice after I sign out.,Android
+REV170,3.3.0,4,2026-07-29,A category filter would help me find the right information quickly.,iOS
+REV171,3.4.0,4,2026-10-16,Voice control support would help users who cannot easily tap the screen.,Android
+REV172,3.3.0,3,2026-06-27,Please add a proper dark mode because the bright screen is uncomfortable at night.,iOS
+REV173,3.4.1,3,2026-10-12,Please provide Malayalam as an available language in the settings.,Android
+REV174,3.4.1,1,2026-08-31,I cannot complete a task because the app exits before the save finishes.,Android
+REV175,3.4.1,2,2026-08-15,The home screen reloads from the beginning whenever I return to it.,Android
+REV176,3.4.0,3,2026-11-27,Please translate the error messages instead of showing only English text.,iOS
+REV177,3.4.0,3,2026-08-09,Could you include a system setting that automatically follows my phone's dark mode?,Android
+REV178,3.2.0,2,2026-06-18,"I receive two OTP messages, and neither one is accepted by the app.",iOS
+REV179,3.4.1,3,2026-09-29,I changed my phone recently and want to know whether my old account remains active.,Android
+REV180,3.2.0,5,2026-09-18,Great work by the development team; the latest version feels polished.,iOS
+REV181,3.3.0,3,2026-07-10,I need to print a clean report directly from the application.,iOS
+REV182,3.4.0,3,2026-10-16,An offline mode would be useful while travelling.,iOS
+REV183,3.4.0,3,2026-11-14,I want an advanced search option with multiple filters together.,iOS
+REV184,3.4.1,3,2026-08-09,Please allow me to view my saved items when there is no internet connection.,iOS
+REV185,3.4.1,2,2026-07-28,Offline changes are not uploaded after the internet connection returns.,Android
+REV186,3.4.1,3,2026-09-04,Can the app export charts together with the underlying data?,iOS
+REV187,3.4.0,5,2026-07-12,The latest update has made the dashboard much easier to navigate.,iOS
+REV188,3.4.0,2,2026-07-22,"After the latest update, my account says session expired whenever I open a page.",iOS
+REV189,3.2.0,3,2026-10-10,Let users queue actions offline and upload them once the connection returns.,iOS
+REV190,3.2.0,2,2026-11-06,The sync icon stays active forever without finishing the upload.,Android
+REV191,3.2.0,2,2026-08-03,Images load slowly and leave empty boxes on the screen.,iOS
+REV192,3.2.0,2,2026-08-01,The app shows different profile information on two devices.,Android
+REV193,3.4.1,3,2026-11-20,Regional language support would make this app easier for my parents.,iOS
+REV194,3.4.0,2,2026-07-13,The payment page keeps spinning even after my bank confirms the transaction.,Android
+REV195,3.3.0,3,2026-11-05,Please add Tamil language support so more people can use the app comfortably.,Android
